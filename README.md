@@ -15,11 +15,13 @@ Type the number of the option you would like to use. Inputting an invalid number
 
 ---
 Only one file can be loaded at a time and it must be .txt. Words should be formatted as such:
-word1:definition
-word2:definition
+word1:definition /n
+word2:definition /n
 ...
-word(n).definition
+word(n).definition /n
 --
 To create a new file from the program, you can simply load a file that has a name not addressed in your folder. The program will create a new .txt document with that name.
 
 In the future, I plan to create a more formal front-end interface and integrate AI-powered translation.
+
+The included dictionary text was generated using ChatGPT, except for a couple entries.

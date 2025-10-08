@@ -13,7 +13,7 @@ Type the number of the option you would like to use. Inputting an invalid number
 6 - Load a different file.
 7 - Exits program.
 
----
+--
 Only one file can be loaded at a time and it must be .txt. Words should be formatted as such:
 word1:definition /n
 word2:definition /n
